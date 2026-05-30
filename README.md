@@ -1,11 +1,5 @@
-# Minecraft Beet project template
+# Beet plugins
 
-A pre-configured GitHub template to quickly set up your [Beet](https://www.github.com/mcbeet/beet) project.
+A unified place for all my utility [beet](https://mcbeet.dev/) plugins, free to use. You can find documentation in their dedicated folder
 
-I've edited it to my special needs / folder structure.
-
-Special thanks to AFancyDog and Foxeddev for the [Original Repository](https://github.com/foxeddev/beet-template).
-
-## License
-
-This project is licensed under [MIT License](LICENSE).
+The plugins are located in ``root/plugins``

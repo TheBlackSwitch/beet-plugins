@@ -8,5 +8,24 @@ if not exist .venv (
     call .venv\Scripts\activate.bat
 )
 
-beet --log debug
+cd plugins
+
+echo:
+
+for /d %%D in (*) do (
+    cd /d "%%D"
+    
+
+    echo ===== Building: %%D =====
+    echo:
+    beet --log debug
+
+    cd ..
+    echo:
+)
+
+echo ===== FINISHED =====
+
+cd ..
+
 python done_sound.py

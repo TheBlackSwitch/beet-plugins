@@ -1,0 +1,10 @@
+{
+  "criteria": {
+    "requirement": {
+      "trigger": "tick"
+    }
+  },
+  "rewards": {
+    "function": "example:example_function"
+  }
+}

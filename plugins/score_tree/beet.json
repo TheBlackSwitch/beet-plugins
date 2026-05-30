@@ -1,0 +1,43 @@
+{
+    "data_pack": {
+        "load": [
+            "src/datapack"
+        ],
+        "name": "Example Datapack"
+    },
+    "resource_pack": {
+        "load": ["src/resourcepack"],
+        "name": "Example Resourcepack"
+    },
+    "pipeline": [
+        "score_tree",
+        "mecha"
+    ],
+    "id": "example",
+    "name": "example",
+    "description": "",
+    "version": "1.0.0a",
+    "require": [
+        "bolt"
+    ],
+    "output": "build",
+    "meta": {
+        "bolt": {
+            "entrypoint": ["tp:main"]
+        },
+        "aliases": [
+            {
+                "regex": "REPLACE_THIS_TEXT",
+                "replace": "Hello World!"
+            },
+            {
+                "regex": "__func__",
+                "replace": "example_function"
+            },
+            {
+                "regex": "CONDITION",
+                "replace": "score @s health"
+            }
+        ]
+    }
+}
