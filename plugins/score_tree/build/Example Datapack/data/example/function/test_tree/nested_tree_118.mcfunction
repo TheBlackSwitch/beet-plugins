@@ -1,0 +1,16 @@
+particle electric_spark ^4.5 ^-1.176 ^3
+particle minecraft:dust{color:[1.0,0.0,1.0],scale:2} ^4.5 ^-1.176 ^3
+particle electric_spark ^4.5 ^2.176 ^3
+particle minecraft:dust{color:[1.0,0.0,1.0],scale:2} ^4.5 ^2.176 ^3
+particle electric_spark ^-4.5 ^-1.176 ^3
+particle minecraft:dust{color:[1.0,0.0,1.0],scale:2} ^-4.5 ^-1.176 ^3
+particle electric_spark ^-4.5 ^2.176 ^3
+particle minecraft:dust{color:[1.0,0.0,1.0],scale:2} ^-4.5 ^2.176 ^3
+particle electric_spark ^-1.176 ^4.5 ^3
+particle minecraft:dust{color:[1.0,0.0,1.0],scale:2} ^-1.176 ^4.5 ^3
+particle electric_spark ^-1.176 ^-3.5 ^3
+particle minecraft:dust{color:[1.0,0.0,1.0],scale:2} ^-1.176 ^-3.5 ^3
+particle electric_spark ^1.176 ^4.5 ^3
+particle minecraft:dust{color:[1.0,0.0,1.0],scale:2} ^1.176 ^4.5 ^3
+particle electric_spark ^1.176 ^-3.5 ^3
+particle minecraft:dust{color:[1.0,0.0,1.0],scale:2} ^1.176 ^-3.5 ^3

@@ -20,24 +20,5 @@
     "require": [
         "bolt"
     ],
-    "output": "build",
-    "meta": {
-        "bolt": {
-            "entrypoint": ["tp:main"]
-        },
-        "aliases": [
-            {
-                "regex": "REPLACE_THIS_TEXT",
-                "replace": "Hello World!"
-            },
-            {
-                "regex": "__func__",
-                "replace": "example_function"
-            },
-            {
-                "regex": "CONDITION",
-                "replace": "score @s health"
-            }
-        ]
-    }
+    "output": "build"
 }

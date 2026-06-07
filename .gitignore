@@ -6,3 +6,5 @@ venv/
 __pycache__/
 # paint-dot-net edit files which we don't need
 *.pdn
+__todo__.web
+export.json
