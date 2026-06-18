@@ -1,4 +1,4 @@
-# Aliases
+# Score tree
 This plugin is used to easily generate binary tree score checks with many optimizations. 
 
 # :sparkles: features
